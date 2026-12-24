@@ -64,4 +64,4 @@ ab-test-analysis/
 ```
 
 ## Author
-Harshvardhan Singh: [GitHub](https://github.com/CryptedBlade) · [LinkedIn](https://www.linkedin.com/in/harshhhhhh) · [Portfolio](https://harshhhhhdata.lovable.app)
+Harshvardhan Singh: [GitHub](https://github.com/CryptedBlade) · [LinkedIn](https://www.linkedin.com/in/harshhhhhh) · [Portfolio](https://harshhhhhdata.pages.dev)
